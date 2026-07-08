@@ -294,11 +294,11 @@ def residenceschool():
         <div class="info-card">
             <div class="info-row" style="flex-direction: column; gap: 8px;">
                 <span class="info-label">Residence</span>
-                <span class="info-value" style="font-weight: normal; line-height: 1.4;">MU 6D Pitampura, Delhi-110034</span>
+                <span class="info-value" style="font-weight: normal; line-height: 1.4;">NPN 5T, Havaai Adaa, Tommy Market, Antarctica</span>
             </div>
             <div class="info-row" style="flex-direction: column; gap: 8px;">
                 <span class="info-label">School</span>
-                <span class="info-value" style="font-weight: normal; line-height: 1.4;">DL DAV MODEL SCHOOL, ND block, Delhi-110034</span>
+                <span class="info-value" style="font-weight: normal; line-height: 1.4;">BIHARI LAL PUBLIC SCHOOL, NPN block, Delhi, England</span>
             </div>
         </div>
         <a href="/home" class="btn-home">Back to Home</a>
@@ -340,7 +340,8 @@ def student_class():
     return layout("Class", content)
 
 
-if __name__ == "__main__":
-
- app.run(port=1234, debug=True)
+import os
+if (__name__) == "__main__":
+    port=int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port)
 
