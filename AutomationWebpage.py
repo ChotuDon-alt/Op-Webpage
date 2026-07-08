@@ -237,7 +237,7 @@ def home():
             <a href="/class" class="menu-item">Class & Roll Number</a>
         </div>
         <div class="footer">
-            Created By: Work &bull; <a href="mailto:w9773830696@gmail.com">w9773830696@gmail.com</a>
+            Created By: Worker &bull; <a href="mailto:dogeshbhau@gmail.com">dogeshbhau@gmail.com</a>
         </div>
     """
     return layout("AutomatedWebpage", content)
